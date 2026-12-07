@@ -1,0 +1,88 @@
+<http-page dynamicAction="c79a24b4-7474-493c-89c0-894b79bfa57b"
+    executeResourcesDynamically="true"
+    forceEncodingForDynamicResources="false"
+    name="/us/en/api-commerce/session/get-session"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/8f727c1a-4151-4ddb-bcdc-f05a91890300.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="8f727c1a-4151-4ddb-bcdc-f05a91890300">
+    <embedded-action>7e6488f4-cea5-4199-a176-399fcb63f30a</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_fe2f56d1-72d1-49d5-9dc7-baed9f668745.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/us/en/api-commerce/session/get-session"
+    path="/us/en/api-commerce/session/get-session" postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/8f727c1a-4151-4ddb-bcdc-f05a91890300.zip"
+    recordedResponseCode="200" responseSize="123"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="7e6488f4-cea5-4199-a176-399fcb63f30a" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_87c4ca6a-577c-4360-bd76-16e2b60ebe65</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_87c4ca6a-577c-4360-bd76-16e2b60ebe65.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: application/json;charset=UTF-8&#xd;
+cf-ray: a5f6c7dfdb56cb80-IAD&#xd;
+cf-cache-status: DYNAMIC&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+content-encoding: gzip&#xd;
+expires: 0&#xd;
+server: cloudflare&#xd;
+set-cookie: anonymous-consents=%5B%5D; Max-Age=31536000; Expires=Wed, 24 Nov 2027 07:43:06 GMT; Path=/; Secure; HttpOnly&#xd;
+set-cookie: saveforlater=c198b424-c3f4-48a0-8796-20ac2e61355f; Max-Age=360000000; Expires=Wed, 21 Apr 2038 23:43:06 GMT; Path=/; Secure; HttpOnly&#xd;
+set-cookie: JSESSIONID=Y0-7e095f2e-04f8-41d0-b9d5-123d3740c5c4.accstorefront-65c647fb6-rxxq9; Path=/; Secure; HttpOnly; SameSite=Strict&#xd;
+set-cookie: ROUTE=.accstorefront-65c647fb6-rxxq9; Path=/; Secure; HttpOnly; SameSite=None&#xd;
+set-cookie: locale=en_US; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/; domain=harley-davidson.com;&#xd;
+set-cookie: language=en; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/; domain=harley-davidson.com;&#xd;
+set-cookie: country=us; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/; domain=harley-davidson.com;&#xd;
+set-cookie: cwpLocCountryLanguage=en_US; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/;domain=harley-davidson.com;&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+vary: Accept-Encoding,User-Agent&#xd;
+pragma: no-cache&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+x-sap-pad: 2&#xd;
+cf-locale: en_US; expires=Tue, 24 Nov 2026 10:43:06 GMT;&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-dynamic-resources-action actionType="1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6" name=""
+    path="&lt;dynamic resources>" postType="1"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/8f727c1a-4151-4ddb-bcdc-f05a91890300.zip"
+    slaProfileEnabled="false" uid="c79a24b4-7474-493c-89c0-894b79bfa57b" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_c79a24b4-7474-493c-89c0-894b79bfa57b</responsePageFileDescription>
+    <responseHeaders/>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-dynamic-resources-action>

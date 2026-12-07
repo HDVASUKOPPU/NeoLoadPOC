@@ -1,0 +1,3 @@
+<variable-file delimiters=";" filename="Locales List.txt" name="LocaleList" offset="1" order="1" policy="5" range="1" uid="366b5fd5-a9e7-43e3-9007-cb3c038894e5" useFirstLine="true" whenOutOfValues="CYCLE_VALUES">
+<column name="p_locale" number="0"/>
+</variable-file>

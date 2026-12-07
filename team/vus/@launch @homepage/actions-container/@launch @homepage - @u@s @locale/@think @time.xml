@@ -1,0 +1,2 @@
+<delay-action duration="3000" isThinkTime="true" name="Think Time"
+    timeMode="MODE_SIMPLE_THINK_TIME" timeRangeEnd="" timeRangeStart="" uid="de4028dc-72fa-44e4-9a0d-955339613ba3"/>

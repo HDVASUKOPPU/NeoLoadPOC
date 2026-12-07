@@ -1,0 +1,1244 @@
+<http-page dynamicAction="a2adef67-2ae5-427e-bc96-a3a76bd46490"
+    executeResourcesDynamically="true"
+    forceEncodingForDynamicResources="false"
+    name="/global/api/us/en/signup-interrupter"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="601eb24b-59c5-4f57-a76b-91c0a5480937">
+    <embedded-action>05cd081c-adf4-43ec-8cda-2ecc9788c139</embedded-action>
+    <embedded-action>8b6ee636-ed9e-4642-bf17-f144e3e4f020</embedded-action>
+    <embedded-action>323adcfa-6be0-494e-a551-08057d6030b3</embedded-action>
+    <embedded-action>aa18495a-ce21-46bf-84c7-769aee201765</embedded-action>
+    <embedded-action>20ce63f8-f144-4f57-a370-5cadfd298775</embedded-action>
+    <embedded-action>de358fff-7999-4e0a-a5c9-755e3ce58f2b</embedded-action>
+    <embedded-action>b873eb12-bc24-461d-9525-8abedfa5dc02</embedded-action>
+    <embedded-action>56e489ff-2820-4601-acb6-cdc5d107d7fb</embedded-action>
+    <embedded-action>0c079f0a-89e6-4aad-be6c-82b75741ed0e</embedded-action>
+    <embedded-action>096b7f28-3e27-4286-adc4-a5f6971a2fb4</embedded-action>
+    <embedded-action>fe864a62-633b-4225-8582-8b5db6688bd2</embedded-action>
+    <embedded-action>9de6b560-d9f3-4ca5-b3cc-0e909edce543</embedded-action>
+    <embedded-action>95910554-92b7-4259-bc20-b92bff7309fc</embedded-action>
+    <embedded-action>cf5d65ca-b5e7-44ab-b856-f82d264a84aa</embedded-action>
+    <embedded-action>ee4070ca-d80e-44ac-b88d-939e0621cd79</embedded-action>
+    <embedded-action>2dbb6da8-02eb-4475-83b0-d0166e4124a0</embedded-action>
+    <embedded-action>4789295d-bff6-4d24-a0b6-6a400ed27866</embedded-action>
+    <embedded-action>6b0a6a51-febe-42c4-8906-e37b4822075e</embedded-action>
+    <embedded-action>f16ee6e2-27db-4a11-b4c4-12ca7bae66d9</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_bd9c3f9c-b625-4da0-9f48-67077056fade.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1"
+    contentType="application/json; charset=utf-8"
+    eTag="&quot;gpz6v5iq96v&quot;" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false" linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/global/api/us/en/signup-interrupter"
+    path="/global/api/us/en/signup-interrupter" postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="31"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="05cd081c-adf4-43ec-8cda-2ecc9788c139" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_75931f48-5a3d-4c90-adfa-eb4113bff193</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_75931f48-5a3d-4c90-adfa-eb4113bff193.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="accept" value="*/*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: application/json; charset=utf-8&#xd;
+content-length: 31&#xd;
+cf-ray: a5f6c7dfdb5dcb80-IAD&#xd;
+cf-cache-status: REVALIDATED&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: max-age=0, s-maxage=0&#xd;
+etag: "gpz6v5iq96v"&#xd;
+server: cloudflare&#xd;
+set-cookie: locale=en_US; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/; domain=harley-davidson.com;&#xd;
+set-cookie: language=en; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/; domain=harley-davidson.com;&#xd;
+set-cookie: country=us; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/; domain=harley-davidson.com;&#xd;
+set-cookie: cwpLocCountryLanguage=en_US; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/;domain=harley-davidson.com;&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+vary: Accept-Encoding&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+cf-locale: en_US; expires=Tue, 24 Nov 2026 10:43:06 GMT;&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/3odKmm3n2JsPTstPhMd2dY/2a60684bf5595a885471a33a65978952/usa"
+    path="/ctfasset/5vy1mse9fkav/3odKmm3n2JsPTstPhMd2dY/2a60684bf5595a885471a33a65978952/usa"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="8b6ee636-ed9e-4642-bf17-f144e3e4f020" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_8b6ee636-ed9e-4642-bf17-f144e3e4f020.png</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_41f60e4a-c50a-466a-8f74-87ad38e9477e.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="80" separator="=" value="80" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/png&#xd;
+content-length: 1784&#xd;
+cf-ray: a5f6c7dfdb61cb80-IAD&#xd;
+cf-cache-status: REVALIDATED&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: max-age=0, s-maxage=0&#xd;
+etag: "62447e94ac784e378de7c2b0b12099f0"&#xd;
+last-modified: Wed, 11 Nov 2026 22:09:06 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+vary: Accept-Encoding&#xd;
+via: 1.1 07176b2f022f6a02b10faecdd79ef1bc.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: oCqRY0yEyPAzIvjYl2-j539yAC8JH6j0HHAmrUfKQv4UvJpitL5i4g==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Hit from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/6HcI6lNQAnjr3NN3qLL8vS/f53057dde5cd1fd3ba43c88455d1ddbd/2026-deadwood-lifestyle-shd.jpg"
+    path="/ctfasset/5vy1mse9fkav/6HcI6lNQAnjr3NN3qLL8vS/f53057dde5cd1fd3ba43c88455d1ddbd/2026-deadwood-lifestyle-shd.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="323adcfa-6be0-494e-a551-08057d6030b3" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_323adcfa-6be0-494e-a551-08057d6030b3</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_3dc84880-0df5-40f9-bac3-d45749c87399.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="1280" separator="=" value="1280" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 245082&#xd;
+cf-ray: a5f6c7dfdb64cb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+age: 91978&#xd;
+cache-control: max-age=604800, s-maxage=604800, stale-if-error=0, public&#xd;
+etag: "0afabd3485756e42df77167dd9db0edb"&#xd;
+last-modified: Fri, 23 Oct 2026 09:26:04 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 3e36dd267cb267a1625f6ecf58fe0bd2.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: yRZ-VZB1877hrOpZx8RI66O7IMXGDVpcycUaiE8rTQ5UAqNfC2CF7g==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/1XbuMTopTOVxakhOZHYFbO/3ee93547f952f72533b45c2a3a70a8ae/2026-breakout-riding-shd.jpg"
+    path="/ctfasset/5vy1mse9fkav/1XbuMTopTOVxakhOZHYFbO/3ee93547f952f72533b45c2a3a70a8ae/2026-breakout-riding-shd.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="aa18495a-ce21-46bf-84c7-769aee201765" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_aa18495a-ce21-46bf-84c7-769aee201765</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_57d30543-eace-41ec-98de-009f33e81848.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="1280" separator="=" value="1280" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 191964&#xd;
+cf-ray: a5f6c7dfdb67cb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+age: 91978&#xd;
+cache-control: max-age=604800, s-maxage=604800, stale-if-error=0, public&#xd;
+etag: "0c17a028e640dee1dbc41a1a368a4ea3"&#xd;
+last-modified: Thu, 12 Nov 2026 05:19:29 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 0050f627920ad736a86a4cf336d875bc.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: iG5JotNpZmNFWdu1V0NDyJ75dFCbKfyIJis2QCML9hV84Cri0cbDxg==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/1gJLPjAxQgzno8Av8J4Vtb/01f7a9558e3a3992e1d2cfd569827f07/2026-road-glide-limited-lifestyle-shd.jpg"
+    path="/ctfasset/5vy1mse9fkav/1gJLPjAxQgzno8Av8J4Vtb/01f7a9558e3a3992e1d2cfd569827f07/2026-road-glide-limited-lifestyle-shd.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="20ce63f8-f144-4f57-a370-5cadfd298775" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_20ce63f8-f144-4f57-a370-5cadfd298775</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_d72a8028-76e2-4eed-8c3a-4920ef5f4606.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="1280" separator="=" value="1280" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 196625&#xd;
+cf-ray: a5f6c7dfdb6acb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+age: 91978&#xd;
+cache-control: max-age=604800, s-maxage=604800, stale-if-error=0, public&#xd;
+etag: "fbf8c6d08b591b7a52c6a475b81f2c18"&#xd;
+last-modified: Tue, 17 Nov 2026 21:51:48 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+vary: Accept-Encoding&#xd;
+via: 1.1 4647dc1c8001fa9f311935bafe4ec8c2.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: NLRTpadL_AUBRhZqYtQgdO8zI89Yl0ybMMtvIkmeOM9GRQhilxNMfQ==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Hit from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/3NcX5mb7Olc1yQQdWV5WbZ/dcb0acbfd864dbabf0c319702c331477/2026-nightster-special-riding-shd.jpg"
+    path="/ctfasset/5vy1mse9fkav/3NcX5mb7Olc1yQQdWV5WbZ/dcb0acbfd864dbabf0c319702c331477/2026-nightster-special-riding-shd.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="de358fff-7999-4e0a-a5c9-755e3ce58f2b" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_de358fff-7999-4e0a-a5c9-755e3ce58f2b</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_23837256-e8f3-4a37-bf94-dc9f1c1da365.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="1280" separator="=" value="1280" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 187654&#xd;
+cf-ray: a5f6c7dfdb6ecb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+age: 91978&#xd;
+cache-control: max-age=604800, s-maxage=604800, stale-if-error=0, public&#xd;
+etag: "bc31fc7a947f1128750b594b1b530dc7"&#xd;
+last-modified: Sun, 15 Nov 2026 00:36:00 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 765a089d25646573f5b6aeee00cc8876.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: g6hIsnCbl9bB_ycHxYnqZ17ZfecWY42zDtTD74Fq2M57B4da6FP2xg==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/3DGRTC9S0l4aasaloIWWpL/a23b355dcddc487ec31e7d760645cb6a/2026_Street_Bob_Solo_Offer_DESKTOP_1920x854.jpg"
+    path="/ctfasset/5vy1mse9fkav/3DGRTC9S0l4aasaloIWWpL/a23b355dcddc487ec31e7d760645cb6a/2026_Street_Bob_Solo_Offer_DESKTOP_1920x854.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="b873eb12-bc24-461d-9525-8abedfa5dc02" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_b873eb12-bc24-461d-9525-8abedfa5dc02</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_9bcb2791-6f1b-4b78-970b-12c1d9446ba1.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="1280" separator="=" value="1280" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 158291&#xd;
+cf-ray: a5f6c7dfdb70cb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+age: 91978&#xd;
+cache-control: max-age=604800, s-maxage=604800, stale-if-error=0, public&#xd;
+etag: "f5d88a40bd6d3cddda252525542d5c51"&#xd;
+last-modified: Mon, 16 Nov 2026 04:41:39 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 0050f627920ad736a86a4cf336d875bc.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: wUNZW5XS8H0HZHsgteoI6azW1o4iDxgQaBmiTvltc7q6L5ZZuuFzgg==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/xVcwhFJcivRzl8zNDb9fl/75e7205b87276d47c8725b19515d858b/2026-street-glide-m75b-motorcycle"
+    path="/ctfasset/5vy1mse9fkav/xVcwhFJcivRzl8zNDb9fl/75e7205b87276d47c8725b19515d858b/2026-street-glide-m75b-motorcycle"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="56e489ff-2820-4601-acb6-cdc5d107d7fb" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_56e489ff-2820-4601-acb6-cdc5d107d7fb</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_ce852daa-12d8-4dc7-88a9-11c35b1433ae.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="320" separator="=" value="320" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 18011&#xd;
+cf-ray: a5f6c7dfdb72cb80-IAD&#xd;
+cf-cache-status: REVALIDATED&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: max-age=0, s-maxage=0&#xd;
+etag: "14af7d7a91f56b0cea9314de1b1285a3"&#xd;
+last-modified: Wed, 04 Nov 2026 20:51:43 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 0050f627920ad736a86a4cf336d875bc.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: LGzriSccws4V4BuHEfF7gPJBZlFGbL9DB_TZbnU9sEiIlawzafSWLw==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/4hdLRQ0KjooVkL35qcGAu0/2ab300509c0cf959f0bace8eb4d2bcb4/2026-road-glide-m80-motorcycle.jpg"
+    path="/ctfasset/5vy1mse9fkav/4hdLRQ0KjooVkL35qcGAu0/2ab300509c0cf959f0bace8eb4d2bcb4/2026-road-glide-m80-motorcycle.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="0c079f0a-89e6-4aad-be6c-82b75741ed0e" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_0c079f0a-89e6-4aad-be6c-82b75741ed0e</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_ed0e4711-fec3-46bd-b0e5-e0f598389df0.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="320" separator="=" value="320" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 16804&#xd;
+cf-ray: a5f6c7dfdb8dcb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+age: 91978&#xd;
+cache-control: max-age=604800, s-maxage=604800, stale-if-error=0, public&#xd;
+etag: "027df399ef2e8ad9ce257bca9b96c5ae"&#xd;
+last-modified: Sat, 07 Nov 2026 02:47:06 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 0050f627920ad736a86a4cf336d875bc.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: f1b911fyj67Z4AnxXacHx8hnKcXjx7QxeM62v2b0nrkhDako1AvsAQ==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/1o5Ll2EiilpXpDhIQ5eezq/ce2d8448ad232e089a3d0f6bb0e10a02/2026-street-glide-limited-m78-motorcycle"
+    path="/ctfasset/5vy1mse9fkav/1o5Ll2EiilpXpDhIQ5eezq/ce2d8448ad232e089a3d0f6bb0e10a02/2026-street-glide-limited-m78-motorcycle"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="096b7f28-3e27-4286-adc4-a5f6971a2fb4" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_096b7f28-3e27-4286-adc4-a5f6971a2fb4</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_20018527-4299-43c4-a528-9d21b612a2b5.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="320" separator="=" value="320" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 15247&#xd;
+cf-ray: a5f6c7dfdb8ecb80-IAD&#xd;
+cf-cache-status: REVALIDATED&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: max-age=0, s-maxage=0&#xd;
+etag: "14cc6bb3fed0aa62e5439509d067482b"&#xd;
+last-modified: Sun, 08 Nov 2026 23:12:18 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 5e868b55b502623cfa1c1fa31e1c91c8.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: wJYPlaoSuFEZTzZbFGkygEUOXY_C_2e_vgIP8VYZsCsQZlyFwgS88g==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/3atbUi33IcX7aIyRugjv8P/ef9fd6802d8476ec2ee11a2041edb0fd/2026-road-glide-limited-m76-motorcycle"
+    path="/ctfasset/5vy1mse9fkav/3atbUi33IcX7aIyRugjv8P/ef9fd6802d8476ec2ee11a2041edb0fd/2026-road-glide-limited-m76-motorcycle"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="fe864a62-633b-4225-8582-8b5db6688bd2" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_fe864a62-633b-4225-8582-8b5db6688bd2</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_1e288a80-f7f0-4aae-b8c5-ba1b73e906e1.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="320" separator="=" value="320" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 16020&#xd;
+cf-ray: a5f6c7dfdb91cb80-IAD&#xd;
+cf-cache-status: REVALIDATED&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: max-age=0, s-maxage=0&#xd;
+etag: "6cd53da0d802311d0ef1dc294e727421"&#xd;
+last-modified: Fri, 06 Nov 2026 23:05:11 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 cded7f6feab5e981a7d2ac5d0ce86a38.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: GeNzvAkdbnUfbZjXF5UJBhqmH2YmmS8nGz4pIyoDL5eQpIwejnPS3g==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/CygKhNHbfau3UUMt7HCwg/10dcfc3395d0930379cd7425f4560e43/2026-cvo-street-glide-st-m67b-motorcycle"
+    path="/ctfasset/5vy1mse9fkav/CygKhNHbfau3UUMt7HCwg/10dcfc3395d0930379cd7425f4560e43/2026-cvo-street-glide-st-m67b-motorcycle"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="9de6b560-d9f3-4ca5-b3cc-0e909edce543" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_9de6b560-d9f3-4ca5-b3cc-0e909edce543</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_3dc691c8-32d7-474e-888c-b5c5d909447d.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="320" separator="=" value="320" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 16736&#xd;
+cf-ray: a5f6c7dfdb94cb80-IAD&#xd;
+cf-cache-status: REVALIDATED&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: max-age=0, s-maxage=0&#xd;
+etag: "be57b8b09018474be01c80f18ed509b1"&#xd;
+last-modified: Mon, 16 Nov 2026 21:09:37 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 0eead6b6d592f7fb31a5629652c63870.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: _GAieqqAwcQBnthi6XPyyt4nEwr_vgdbNqu12FLKZhzfoPSqq3EhhA==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/30NnCUQL6PM2CkMX8xtpvv/390bef42d9b302f10082e8362b4d1e2e/2026-cvo-road-glide-st-m65b-motorcycle"
+    path="/ctfasset/5vy1mse9fkav/30NnCUQL6PM2CkMX8xtpvv/390bef42d9b302f10082e8362b4d1e2e/2026-cvo-road-glide-st-m65b-motorcycle"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="95910554-92b7-4259-bc20-b92bff7309fc" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_95910554-92b7-4259-bc20-b92bff7309fc</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_e53a9e97-bc23-4919-ba35-ed9c2178ff65.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="320" separator="=" value="320" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 18701&#xd;
+cf-ray: a5f6c7dfdb99cb80-IAD&#xd;
+cf-cache-status: REVALIDATED&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: max-age=0, s-maxage=0&#xd;
+etag: "e12744ca217fb6aac52ff6b6cecb8b16"&#xd;
+last-modified: Sat, 14 Nov 2026 01:37:11 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 765a089d25646573f5b6aeee00cc8876.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: A0DLaD6j1EeaOXP3Zk2nTGdCYb9AjywxiBDI1lMDvP6XoEVGfRpNPg==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/6pFnefVTf5cv2ajh5KsNIZ/a41b8e3c17f205986db94cc3444ba3fd/2026-cvo-street-glide-m63-motorcycle"
+    path="/ctfasset/5vy1mse9fkav/6pFnefVTf5cv2ajh5KsNIZ/a41b8e3c17f205986db94cc3444ba3fd/2026-cvo-street-glide-m63-motorcycle"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="cf5d65ca-b5e7-44ab-b856-f82d264a84aa" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_cf5d65ca-b5e7-44ab-b856-f82d264a84aa</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_27aab130-2683-424b-80c7-5b3702ee0334.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="320" separator="=" value="320" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 18893&#xd;
+cf-ray: a5f6c7dfdba0cb80-IAD&#xd;
+cf-cache-status: REVALIDATED&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: max-age=0, s-maxage=0&#xd;
+etag: "d5419a3153de184a52d62a210be215d9"&#xd;
+last-modified: Sat, 14 Nov 2026 03:06:30 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 6c2928244082469db08603e0560ef74e.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: J1TZhGLOh63HEDpojZhClwRc5AFgAnOGKZOIIwF-m014UU2iX997cg==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/2Za6FpXn8YFDjhopUYlYNg/e28edaa34cb73074252ab58bf4895d77/2026-cvo-street-glide-limited-m64-motorcycle"
+    path="/ctfasset/5vy1mse9fkav/2Za6FpXn8YFDjhopUYlYNg/e28edaa34cb73074252ab58bf4895d77/2026-cvo-street-glide-limited-m64-motorcycle"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="ee4070ca-d80e-44ac-b88d-939e0621cd79" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_ee4070ca-d80e-44ac-b88d-939e0621cd79</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_60524bc3-6eb1-4581-b9ff-1d8b61cb7cf3.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="320" separator="=" value="320" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 21008&#xd;
+cf-ray: a5f6c7dfeba5cb80-IAD&#xd;
+cf-cache-status: REVALIDATED&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+cache-control: max-age=0, s-maxage=0&#xd;
+etag: "2ae0fc03b5ced2685d2d8a78960cfc17"&#xd;
+last-modified: Thu, 19 Nov 2026 19:23:54 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+via: 1.1 cded7f6feab5e981a7d2ac5d0ce86a38.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: aaVIhHHb2RaVyBUPHxHy-ABT97Bw8--n6J9wOnm-LnhS2OE6jWf_YQ==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: Miss from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/7z2uEivEsybYc8PpbljXd9/dfeaba5caeba64311fc6e043197803ee/2026_Round03_Assen_BWC_shd.jpg"
+    path="/ctfasset/5vy1mse9fkav/7z2uEivEsybYc8PpbljXd9/dfeaba5caeba64311fc6e043197803ee/2026_Round03_Assen_BWC_shd.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="2dbb6da8-02eb-4475-83b0-d0166e4124a0" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_2dbb6da8-02eb-4475-83b0-d0166e4124a0</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_7d523a94-e1ef-44fe-8ff7-18f4c6c532c9.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="1280" separator="=" value="1280" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 159674&#xd;
+cf-ray: a5f6c7dfebaacb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+age: 3137&#xd;
+cache-control: max-age=604800, s-maxage=604800, stale-if-error=0, public&#xd;
+etag: "c76c6b6253ee7be73bb5325961343f32"&#xd;
+last-modified: Tue, 27 Oct 2026 14:19:57 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+vary: Accept-Encoding&#xd;
+via: 1.1 0eead6b6d592f7fb31a5629652c63870.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: QmG6HngbRzqaBS2OFRt3C1qsGl9ayyjcbNiGF-dU0YAXSB3gR3aw9w==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: RefreshHit from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/7bgTlDOM3K6nNCozZ95SiK/d8a9893ad8dc71bbe197749b8160b572/2026-heritage-classic-riding-shd.jpg"
+    path="/ctfasset/5vy1mse9fkav/7bgTlDOM3K6nNCozZ95SiK/d8a9893ad8dc71bbe197749b8160b572/2026-heritage-classic-riding-shd.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="4789295d-bff6-4d24-a0b6-6a400ed27866" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_4789295d-bff6-4d24-a0b6-6a400ed27866</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_4fb39d30-ec99-4bd6-a40d-686e29883287.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="1280" separator="=" value="1280" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 233563&#xd;
+cf-ray: a5f6c7dfebafcb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+age: 91978&#xd;
+cache-control: max-age=604800, s-maxage=604800, stale-if-error=0, public&#xd;
+etag: "36f74674328387c52d6e6dbd69008724"&#xd;
+last-modified: Mon, 16 Nov 2026 04:41:40 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+vary: Accept-Encoding&#xd;
+via: 1.1 cded7f6feab5e981a7d2ac5d0ce86a38.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: AF2soo9e_20ysuyl0morLv1hFXyv7cBG9VL5CTzrBK1m66q1kLpzrA==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: RefreshHit from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/jpeg" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/ctfasset/5vy1mse9fkav/uzX49KZ2mQnZ2ZvvLVEBQ/3f53d8655f106c43a90c1764c400737e/2026-pan-america-1250-limited-lifestyle-shd.jpg"
+    path="/ctfasset/5vy1mse9fkav/uzX49KZ2mQnZ2ZvvLVEBQ/3f53d8655f106c43a90c1764c400737e/2026-pan-america-1250-limited-lifestyle-shd.jpg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="6b0a6a51-febe-42c4-8906-e37b4822075e" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_6b0a6a51-febe-42c4-8906-e37b4822075e</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_405485a8-e93d-47ab-8fb1-da3f3aba4319.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="impolicy"
+        recordRawValue="myresize" separator="=" value="myresize" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="rw"
+        recordRawValue="1280" separator="=" value="1280" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: image/jpeg&#xd;
+content-length: 190724&#xd;
+cf-ray: a5f6c7dfebb1cb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+accept-ranges: bytes&#xd;
+access-control-allow-origin: *&#xd;
+age: 91978&#xd;
+cache-control: max-age=604800, s-maxage=604800, stale-if-error=0, public&#xd;
+etag: "451ae25b94e5f2c27fa1521a2292e3a3"&#xd;
+last-modified: Mon, 16 Nov 2026 04:41:40 GMT&#xd;
+server: cloudflare&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+vary: Accept-Encoding&#xd;
+via: 1.1 19b23d8148d2d868553ed440cc451008.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-id: 6DdHvqbWHmqnv5H-B0zdthHTCkESizEnFvbqFbtZy5D1rCcOctHrHA==&#xd;
+x-amz-cf-pop: IAD61-P12&#xd;
+x-cache: RefreshHit from cloudfront&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-xss-protection: 1; mode=block&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/xml"
+    enabled="false" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false" linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/etc/designs/h-d/favicon.ico"
+    path="/etc/designs/h-d/favicon.ico" postType="6"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    recordedResponseCode="404" responseSize="223"
+    serverUid="staging.harley-davidson.com" slaProfileEnabled="false"
+    uid="f16ee6e2-27db-4a11-b4c4-12ca7bae66d9" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f2572830-6420-4daf-a2a6-770b032bf1c0.xml</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f2572830-6420-4daf-a2a6-770b032bf1c0.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://staging.harley-davidson.com/us/en/index.html"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Google Chrome&quot;;v=&quot;158&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="cookie" value="mbox=session%23e55580b4fc0e530a5b9bb83ce0553042%231795507984%7CPC%237394304f00a1e7c53d09e70dd34900aa.34_0%231811058184%7Cversion%3D2.11.4; __cf_bm=pZnDsYaMbleCWXH8WcMITsg2LjCdQ6lYAXlHmwjf7js-1795506184.7538571-1.0.1.1-bUGupmSnEMLttsW6jlmCscugkt4mIQGlAfIDj7M19wx4C.gmxmSHuwrxoA0AjQRLypiUT153GaPDTGhd1iBBBv98Upb04b3NuiXB9B9jsy0hW5QpBuefRrp6pE9MW3Z3; locale=en_US; language=en; country=US; cwpLocCountryLanguage=en_US; locale=en-US"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 404&#xd;
+date: Tue, 24 Nov 2026 07:43:06 GMT&#xd;
+content-type: application/xml&#xd;
+cf-ray: a5f6c7e00c0bcb80-IAD&#xd;
+cf-cache-status: HIT&#xd;
+access-control-allow-origin: *&#xd;
+age: 586&#xd;
+cache-control: max-age=600, s-maxage=600, stale-if-error=7776000, public&#xd;
+server: cloudflare&#xd;
+set-cookie: locale=en_US; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/; domain=harley-davidson.com;&#xd;
+set-cookie: language=en; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/; domain=harley-davidson.com;&#xd;
+set-cookie: country=US; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/; domain=harley-davidson.com;&#xd;
+set-cookie: cwpLocCountryLanguage=en_US; expires=Tue, 24 Nov 2026 10:43:06 GMT; Path=/;domain=harley-davidson.com;&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=harley-davidson.com&#xd;
+set-cookie: MGX_UC=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=www.harley-davidson.com&#xd;
+access-control-allow-credentials: true&#xd;
+access-control-allow-headers: x-requested-with, content-type&#xd;
+access-control-allow-methods: GET, POST, OPTIONS&#xd;
+access-control-max-age: 3600&#xd;
+cf-locale: en_US; expires=Tue, 24 Nov 2026 10:43:06 GMT;&#xd;
+expect-ct: max-age=86400, enforce&#xd;
+referrer-policy: same-origin&#xd;
+x-content-type-options: nosniff&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+x-ms-request-id: b1ac0989-a01e-008e-0ae6-7b6d7b000000&#xd;
+x-ms-version: 2014-02-14&#xd;
+x-xss-protection: 1; mode=block&#xd;
+content-encoding: br&#xd;
+alt-svc: h3=":443"; ma=86400</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-dynamic-resources-action actionType="1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6" name=""
+    path="&lt;dynamic resources>" postType="1"
+    recordedArtifactZipFileName="team/vus/@launch @homepage/%resources%/recorded-artifacts/601eb24b-59c5-4f57-a76b-91c0a5480937.zip"
+    slaProfileEnabled="false" uid="a2adef67-2ae5-427e-bc96-a3a76bd46490" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_a2adef67-2ae5-427e-bc96-a3a76bd46490</responsePageFileDescription>
+    <responseHeaders/>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-dynamic-resources-action>
